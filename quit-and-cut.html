@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Quit&amp;Cut">
+<meta name="theme-color" content="#0B0D10">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<title>Quit &amp; Cut</title>
+<style>
+:root{--bg:#0B0D10;--card:#14181F;--line:rgba(255,255,255,.08);--tx:#F3F4F6;--mu:#9CA3AF;--g:#10B981;--a:#F59E0B;--o:#F97316;--b:#38BDF8;--r:#EF4444;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font:15px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(env(safe-area-inset-bottom) + 84px);max-width:480px;margin:auto}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+h3{font-size:19px;margin-bottom:6px}
+.mu{color:var(--mu);font-size:13px}
+button,input{font:inherit;color:inherit;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#1D232C;padding:8px 12px}
+button{font-weight:600;cursor:pointer}
+input{width:100%;font-size:16px}
+label{display:block;font-size:13px;color:var(--mu);margin:10px 0 4px}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+.between{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wide{width:100%;margin-top:8px}
+header{margin-bottom:12px}header b{letter-spacing:.06em}
+#timer{background:none;border:0;padding:0;color:var(--g);font-size:30px;font-weight:700;text-align:left}
+.pills{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:10px}
+.pills button{padding:4px;font-size:11px;display:flex;flex-direction:column;align-items:center}
+.pills svg{width:18px;height:18px}
+.pills .on{border-color:var(--a);color:var(--a)}
+.hero{border-color:rgba(245,158,11,.55)}
+.sos{width:100%;min-height:72px;background:var(--o);color:#160a02;font-size:20px;font-weight:800;border:0}
+.red{color:var(--r)}.grn{color:var(--g)}.amb{color:var(--a)}.blu{color:var(--b)}
+.big{font-size:26px;font-weight:700}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0F1217;border-top:1px solid var(--line);padding:6px 8px calc(env(safe-area-inset-bottom) + 6px);z-index:5}
+nav button{flex:1;background:none;border:0;color:var(--mu)}nav button.on{color:var(--tx);background:#1D232C}
+.pf{display:flex;gap:6px;margin-top:6px}.pf button{flex:1}
+.pf .p{background:var(--g);color:#04150f}.pf .f{background:var(--r);color:#fff}.pf .n{background:var(--mu);color:#111}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.sq{aspect-ratio:1;border-radius:8px;background:#262d38;display:flex;align-items:center;justify-content:center;font-size:11px;padding:0;min-height:0;border:0}
+.sq.g{background:var(--g);color:#04150f}.sq.a{background:var(--a);color:#1c1202}.sq.r{background:var(--r)}
+.bar{height:8px;border-radius:4px;background:#262d38;margin:4px 0 10px;overflow:hidden}.bar i{display:block;height:100%}
+.pill{display:inline-block;padding:6px 12px;border-radius:99px;font-weight:800;border:1px solid currentColor}
+.overlay{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;padding:calc(env(safe-area-inset-top) + 24px) 20px calc(env(safe-area-inset-bottom) + 24px);text-align:center}
+.overlay.dim{background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center}
+.overlay.dim .card{width:100%;max-width:420px;text-align:left;max-height:90vh;overflow:auto}
+#sosTime{font-size:76px;font-weight:800;margin:20px 0}
+textarea{width:100%;height:220px;background:#0B0D10;color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:10px;font:16px ui-monospace,monospace}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div id="sos"></div>
+<div id="modal"></div>
+<script>
+'use strict';
+const KEY='quit_cut_hud_v1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pad=n=>String(n).padStart(2,'0');
+const dk=(d=new Date())=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const addDays=(k,n)=>{const[y,m,d]=k.split('-').map(Number);return dk(new Date(y,m-1,d+n,12))};
+// Before 05:00, offer to sign off the previous day.
+const nightKey=(d=new Date())=>d.getHours()<5?addDays(dk(d),-1):dk(d);
+const hhmm=m=>pad(Math.floor(m/60))+':'+pad(m%60);
+
+const defaults=()=>{const now=new Date().toISOString();return{schemaVersion:1,updatedAt:now,
+config:{quitStartISO:now,savingsStartISO:now,startWeightKg:77.75,goalWeightKg:69,baselineCigsPerDay:8,costPerCigInr:18,defaultSwapKcal:200,sleepCutoffHHMM:'01:00'},
+activeTimers:{sosEndsAtMs:null,sosTrigger:null,morningEndsAtMs:null},days:{}}};
+const blankDay=()=>({zeroCigs:null,slippedCigs:0,zeroWorkdayCarry:null,weekendExempt:null,cutTargetHit:null,movementDone:null,sleepBeforeCutoff:null,bedtimeHHMM:'',fastedWeightKg:null,waistCm:null,urgesSurvived:0,snackSwapsBlocked:0,slipTriggers:[],morningChecks:{water:false,loo:false,brush:false}});
+
+function validate(o){
+  const isObj=v=>v&&typeof v==='object'&&!Array.isArray(v);
+  const need=(c,m)=>{if(!c)throw new Error(m)};
+  need(isObj(o),'Not a JSON object');need(o.schemaVersion===1,'Unsupported schemaVersion');
+  need(isObj(o.config)&&isObj(o.days),'Missing config or days');
+  const d=defaults(),c={...d.config,savingsStartISO:o.config.quitStartISO,...o.config};
+  for(const k of ['quitStartISO','savingsStartISO'])need(typeof c[k]==='string'&&!isNaN(Date.parse(c[k])),'Bad '+k);
+  for(const k of ['startWeightKg','goalWeightKg','baselineCigsPerDay','costPerCigInr','defaultSwapKcal'])need(Number.isFinite(c[k])&&c[k]>=0,'Bad config.'+k);
+  need(/^([01]\d|2[0-3]):[0-5]\d$/.test(c.sleepCutoffHHMM),'Bad sleepCutoffHHMM');
+  const days={};
+  for(const[k,v]of Object.entries(o.days)){
+    need(/^\d{4}-\d{2}-\d{2}$/.test(k)&&isObj(v),'Bad day '+k);
+    const x={...blankDay(),...v};
+    for(const f of ['slippedCigs','urgesSurvived','snackSwapsBlocked'])need(Number.isInteger(x[f])&&x[f]>=0,k+': bad '+f);
+    for(const f of ['fastedWeightKg','waistCm'])need(x[f]===null||(Number.isFinite(x[f])&&x[f]>0),k+': bad '+f);
+    for(const f of ['zeroCigs','zeroWorkdayCarry','weekendExempt','cutTargetHit','movementDone','sleepBeforeCutoff'])need(x[f]===null||typeof x[f]==='boolean',k+': bad '+f);
+    need(typeof x.bedtimeHHMM==='string'&&Array.isArray(x.slipTriggers)&&isObj(x.morningChecks),k+': bad fields');
+    for(const f of ['spliffsCount','daytimeSpliffBreach','spliffMarks','spliffOk'])delete x[f];
+    days[k]=x;
+  }
+  delete c.spliffCap;delete c.eveningGateHour;
+  return{schemaVersion:1,updatedAt:typeof o.updatedAt==='string'?o.updatedAt:d.updatedAt,config:c,activeTimers:{...d.activeTimers,...(isObj(o.activeTimers)?o.activeTimers:{})},days};
+}
+
+const StorageAdapter={
+  corrupt:null,failed:false,
+  load(){
+    let raw=null;
+    try{raw=localStorage.getItem(KEY)}catch(e){this.failed=true;return defaults()}
+    if(raw===null){const s=defaults();this.save(s);return s}
+    try{return validate(JSON.parse(raw))}catch(e){this.corrupt={raw,msg:e.message};return defaults()}
+  },
+  save(s){
+    if(this.corrupt)return;
+    s.updatedAt=new Date().toISOString();
+    try{localStorage.setItem(KEY,JSON.stringify(s));this.failed=false}catch(e){this.failed=true}
+  },
+  exportJSON(s){return JSON.stringify(s,null,2)},
+  importJSON(text){return validate(JSON.parse(text))},
+  async syncNow(){return{ok:false,reason:'Sync not configured'}}
+};
+
+let S=StorageAdapter.load(),tab='hud',manual=null,logDate=dk(),lastSlot='';
+const day=(k=dk())=>S.days[k]||blankDay();
+const edit=(k,fn)=>{const d=S.days[k]||blankDay();fn(d);S.days[k]=d;StorageAdapter.save(S)};
+const persist=()=>{StorageAdapter.save(S);render()};
+const isWeekend=k=>{const[y,m,d]=k.split('-').map(Number);return[0,6].includes(new Date(y,m-1,d).getDay())};
+const exempt=(k,d)=>d.weekendExempt??isWeekend(k);
+const cigPass=d=>d.slippedCigs>0?false:d.zeroCigs;
+const sleepOk=t=>{const c=S.config.sleepCutoffHHMM;const n=x=>{const[h,m]=x.split(':').map(Number);return(h<12?h+24:h)*60+m};return n(t)<=n(c)};
+const checks=(k,d)=>({cig:cigPass(d),carry:exempt(k,d)?true:d.zeroWorkdayCarry,cut:d.cutTargetHit,move:d.movementDone,sleep:d.sleepBeforeCutoff});
+const logged=(k,d)=>{const c=checks(k,d);if(exempt(k,d))delete c.carry;return Object.values(c).some(v=>v!==null)};
+const colour=k=>{const d=S.days[k];if(!d||!logged(k,d))return'';const c=checks(k,d);if(c.cig===false||c.carry===false)return'r';return Object.values(c).every(v=>v===true)?'g':'a'};
+
+function smokeFree(){let m=Math.max(0,Math.floor((Date.now()-Date.parse(S.config.quitStartISO))/6e4));return{d:Math.floor(m/1440),h:Math.floor(m/60)%24,m:m%60}}
+const timerText=()=>{const t=smokeFree();return pad(t.d)+'d '+pad(t.h)+'h '+pad(t.m)+'m'};
+function savings(){
+  const c=S.config,start=Date.parse(c.savingsStartISO),from=dk(new Date(start));
+  let slips=0,swaps=0;
+  for(const[k,d]of Object.entries(S.days)){swaps+=d.snackSwapsBlocked;if(k>=from)slips+=d.slippedCigs}
+  const cigs=Math.max(0,Math.floor(Math.max(0,Date.now()-start)/864e5*c.baselineCigsPerDay-slips));
+  return{cigs,inr:cigs*c.costPerCigInr,kcal:swaps*c.defaultSwapKcal};
+}
+const avg7=k=>{const v=[];for(let i=0;i<7;i++){const w=day(addDays(k,-i)).fastedWeightKg;if(w!==null)v.push(w)}return v.length?v.reduce((a,b)=>a+b,0)/v.length:null};
+function last14(){return Object.keys(S.days).filter(k=>k<=dk()&&logged(k,S.days[k])).sort().slice(-14)}
+function verdict(){
+  const hold=why=>({t:'HOLD — CHECK NOISE',c:'amb',why});
+  const keys=last14();
+  const ws=Object.keys(S.days).filter(k=>k<=dk()&&S.days[k].fastedWeightKg!==null).sort();
+  const last=ws[ws.length-1],prevKey=last&&addDays(last,-7);
+  const now=last?avg7(last):null,prev=last?avg7(prevKey):null;
+  const down=prev!==null&&now<prev-0.1;
+  if(down)return{t:'TREND ON TRACK',c:'grn',why:'7-day average down '+(prev-now).toFixed(2)+' kg week on week.'};
+  if(keys.length<14)return hold(keys.length+'/14 days logged. Keep logging.');
+  if(keys[0]<addDays(dk(),-20))return hold('Logging has gaps. Need 14 days inside the last 21.');
+  const late=keys.filter(k=>S.days[k].sleepBeforeCutoff===false).length;
+  const slips=keys.filter(k=>cigPass(S.days[k])===false).length;
+  const hit=keys.filter(k=>S.days[k].cutTargetHit===true).length;
+  if(late>=4||slips>=3)return hold('Late nights '+late+', slip days '+slips+'. Fix these first.');
+  if(hit<11)return hold('Cut target hit '+hit+'/14. Adherence first.');
+  if(now===null||prev===null||ws.filter(k=>k>=addDays(dk(),-13)).length<8)return hold('Not enough weigh-ins to judge a trend.');
+  const waist=Object.keys(S.days).filter(k=>k<=dk()&&S.days[k].waistCm!==null).sort().slice(-2).map(k=>S.days[k].waistCm);
+  if(waist.length<2)return hold('Log waist on two separate weeks.');
+  if(waist[1]<waist[0])return hold('Weight flat but waist is down.');
+  return{t:'PLATEAU — AUDIT 1 LEVER',c:'red',why:'Weight and waist flat or up. Review ONE lever with your coaches. Do not slash calories.'};
+}
+
+const ICON={Wake:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',Loo:'<path d="M6 3h4v8H6zM4 11h16a8 8 0 0 1-6 7v3H9v-3a8 8 0 0 1-5-7z"/>',Meal:'<path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M18 22V2c-3 2-4 6-3 11h3"/>','6 PM':'<path d="M3 11l9-8 9 8M5 10v11h14V10"/>',Alc:'<path d="M5 3h14l-7 9zM12 12v9M8 21h8"/>'};
+function autoSlot(n=new Date()){
+  const m=n.getHours()*60+n.getMinutes(),we=isWeekend(dk(n));
+  if(m>=300&&m<540)return'Wake';
+  if((m>=780&&m<870)||(m>=1200&&m<1290))return'Meal';
+  if(m>=1080&&m<1170)return'6 PM';
+  if(m>=540&&m<1080)return we?'Off':'Work';
+  return'Night';
+}
+function hero(slot){
+  const d=day();
+  const H={Work:['ZERO CARRY LOCK','No tobacco, no lighter on you. Skip the smoke-break cluster.'],
+  Off:['OFF DUTY','No workday lock. Zero standalone cigarettes still applies.'],
+  Loo:['LOO RULE','Phone and lighter stay outside. In and out.'],
+  Meal:['POST-MEAL LOCK','Anti-Swap Guard: mint or 5-min walk. Zero unplanned snacks.'],
+  '6 PM':['REACHED HOME','Wash face. Change clothes. Now.'],
+  Alc:['BEFORE THE FIRST SIP','Commit: zero standalone cigarettes. Set your hard stop.'],
+  Night:['HOLD THE LINE',(new Date().getHours()>=18?'Zero cigarettes. ':'')+'Lights out before '+S.config.sleepCutoffHHMM+'.'],
+  Wake:['MORNING KILL SEQUENCE','3 minutes. Spike: 20 pushups + shower.']};
+  let x='<h3>'+H[slot][0]+'</h3><p>'+H[slot][1]+'</p>';
+  if(slot==='Meal')x+='<button class="wide" data-a="swap">+ Deflected Snack Swap ('+d.snackSwapsBlocked+' today)</button>'+(d.snackSwapsBlocked?'<button class="wide" data-a="unswap">Undo one</button>':'');
+  if(slot==='Wake'){
+    const steps=[['water','Min 0: full glass of water'],['loo','Min 1: loo, no phone or lighter'],['brush','Min 3: cold splash + brush teeth']];
+    x+='<div id="morning" class="big mono" style="margin:8px 0">03:00</div>'+steps.map(([k,t])=>'<button class="wide" style="text-align:left" data-a="check" data-v="'+k+'">'+(d.morningChecks[k]?'✓ ':'○ ')+t+'</button>').join('')+
+    '<div class="row" style="margin-top:8px"><button data-a="morning">Start / restart</button><button data-a="tasks">Google Tasks</button></div>';
+  }
+  return x;
+}
+function hud(){
+  const slot=manual||autoSlot();
+  lastSlot=autoSlot();
+  return'<header><div class="between"><b>QUIT &amp; CUT</b><span class="mu">● LOCAL</span></div><button id="timer" class="mono" data-a="editStart">'+timerText()+'</button><div class="mu">smoke-free · tap to edit</div></header>'+
+  '<div class="pills">'+Object.keys(ICON).map(p=>'<button data-a="slot" data-v="'+p+'" class="'+(slot===p?'on':'')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'+ICON[p]+'</svg>'+p+'</button>').join('')+'</div>'+
+  '<section class="card hero">'+hero(slot)+(manual?'<button class="wide" data-a="auto">Back to clock</button>':'')+'</section>'+
+  '<button class="sos" data-a="sos">10-MIN SOS TIMER</button>';
+}
+function chart(){
+  const ks=Object.keys(S.days).filter(k=>k<=dk()&&S.days[k].fastedWeightKg!==null).sort().slice(-60);
+  if(!ks.length)return'<p class="mu">No weigh-ins yet.</p>';
+  const t=k=>Date.parse(k+'T12:00:00Z'),x0=t(ks[0]),span=t(ks[ks.length-1])-x0;
+  const pts=ks.map(k=>({k,w:S.days[k].fastedWeightKg,a:avg7(k)})),goal=S.config.goalWeightKg;
+  const all=[goal,...pts.map(p=>p.w)],lo=Math.min(...all)-.5,hi=Math.max(...all)+.5;
+  const X=k=>span?36+(t(k)-x0)/span*292:182,Y=w=>10+(hi-w)/(hi-lo)*150;
+  const line=pts.map(p=>X(p.k).toFixed(1)+','+Y(p.a).toFixed(1)).join(' ');
+  const down=pts[pts.length-1].a<=pts[0].a;
+  return'<svg viewBox="0 0 340 185" width="100%" role="img" aria-label="Weight trend">'+
+  '<line x1="36" x2="328" y1="'+Y(goal)+'" y2="'+Y(goal)+'" stroke="#9CA3AF" stroke-dasharray="4 4"/>'+
+  '<g fill="#9CA3AF" font-size="10"><text x="2" y="'+(Y(goal)+3)+'">'+goal+'</text><text x="2" y="14">'+hi.toFixed(1)+'</text><text x="36" y="180">'+ks[0].slice(5)+'</text><text x="328" y="180" text-anchor="end">'+ks[ks.length-1].slice(5)+'</text></g>'+
+  '<polyline points="'+line+'" fill="none" stroke="'+(down?'#10B981':'#F59E0B')+'" stroke-width="2.5"/>'+
+  pts.map(p=>'<circle cx="'+X(p.k)+'" cy="'+Y(p.w)+'" r="3" fill="#F3F4F6"/>').join('')+'</svg><p class="mu">Dots: daily · Line: 7-day average · Dashed: goal</p>';
+}
+function audit(){
+  const s=savings(),keys=last14(),v=verdict(),a=avg7(dk()),d=day();
+  const bar=(label,fn,good)=>{const n=keys.filter(k=>fn(k,S.days[k])).length;return'<div class="between"><span>'+label+'</span><span class="mono">'+n+' / 14</span></div><div class="bar"><i style="width:'+n/14*100+'%;background:var(--'+(good?'g':'r')+')"></i></div>'};
+  return'<div class="row" style="align-items:stretch"><section class="card"><h2>₹ Saved</h2><div class="big mono grn">₹'+s.inr.toLocaleString('en-IN')+'</div><div class="mu">'+s.cigs+' cigs avoided</div></section><section class="card"><h2>Kcal saved</h2><div class="big mono blu">'+s.kcal.toLocaleString('en-IN')+'</div><div class="mu">urges not snacked</div></section></div>'+
+  '<section class="card"><h2>Verdict</h2><span class="pill '+v.c+'">'+v.t+'</span><p class="mu" style="margin-top:8px">'+v.why+'</p></section>'+
+  '<section class="card"><h2>Fasted weight</h2><div class="row"><div><label for="w">Today (kg)</label><input id="w" type="number" inputmode="decimal" step="0.05" value="'+(d.fastedWeightKg??'')+'"></div><div><label for="wa">Weekly waist (cm)</label><input id="wa" type="number" inputmode="decimal" step="0.1" value="'+(d.waistCm??'')+'"></div></div><button class="wide" data-a="saveW">Save</button><p class="big mono" style="margin:10px 0">'+(a===null?'—':a.toFixed(2)+' kg')+' <span class="mu">7-day avg</span></p>'+chart()+'<p class="mu" style="margin-top:8px">Daily swings of 0.5–1.5 kg are normal (sodium, digestion, early withdrawal water shifts). Judge the 7-day trend + waist only.</p></section>'+
+  '<section class="card"><h2>Last 14 logged days</h2>'+bar('Late nights',(k,d)=>d.sleepBeforeCutoff===false)+bar('Cut target hit',(k,d)=>d.cutTargetHit===true,true)+bar('Zero-move days',(k,d)=>d.movementDone===false)+bar('Cig slip days',(k,d)=>cigPass(d)===false)+'</section>';
+}
+function log(){
+  const k=logDate,d=day(k),c=checks(k,d),ex=exempt(k,d);
+  const pf=(f,label,v,extra)=>'<section class="card"><b>'+label+'</b><div class="pf"><button data-a="set" data-v="'+f+':1" class="'+(v===true&&!extra?'p':'')+'">Pass</button><button data-a="set" data-v="'+f+':0" class="'+(v===false&&!extra?'f':'')+'">Fail</button>'+(f==='carry'?'<button data-a="set" data-v="carry:na" class="'+(extra?'n':'')+'">Off-duty</button>':'')+'</div></section>';
+  const grid=Array.from({length:14},(_,i)=>{const x=addDays(dk(),i-13);return'<button class="sq '+colour(x)+'" data-a="pick" data-v="'+x+'" aria-label="'+x+'">'+Number(x.slice(8))+'</button>'}).join('');
+  return'<section class="card"><label for="date">Date</label><input id="date" type="date" max="'+dk()+'" value="'+k+'">'+(new Date().getHours()<5?'<button class="wide" data-a="pick" data-v="'+nightKey()+'">Sign off last night ('+nightKey().slice(5)+')</button>':'')+'</section>'+
+  pf('cig','0 Standalone Cigs',c.cig)+(d.slippedCigs?'<p class="red" style="margin:-4px 0 12px">'+d.slippedCigs+' cig(s) slipped this day.</p>':'')+
+  pf('carry','Zero Workday Carry (9:30–6:00)',ex?null:d.zeroWorkdayCarry,ex)+
+  pf('cut','Steady Cut Target Hit',c.cut)+pf('move','Movement Floor (Bands / Walk)',c.move)+pf('sleep','Sleep Before Cutoff ('+S.config.sleepCutoffHHMM+')',c.sleep)+
+  '<section class="card"><label for="bed">Actual sleep time (optional, sets Pass/Fail)</label><input id="bed" type="time" value="'+esc(d.bedtimeHHMM)+'"></section>'+
+  '<section class="card"><h2>14 days</h2><div class="grid">'+grid+'</div><p class="mu" style="margin-top:8px">Green all pass · Amber miss or incomplete · Red cig or carry fail · Grey unlogged</p></section>'+
+  '<button class="sos" data-a="copy">Copy Check-In for Coach</button>';
+}
+function setField(v){
+  const[f,x]=v.split(':'),b=x==='1',k=logDate,d=day(k);
+  if(f==='cig'){
+    if(b&&d.slippedCigs&&!confirm('Erase '+d.slippedCigs+' slipped cig(s) for '+k+'?'))return;
+    edit(k,d=>{d.zeroCigs=b;d.slippedCigs=b?0:Math.max(1,d.slippedCigs)});
+    if(!b){const n=Number(prompt('How many cigarettes?',String(day(k).slippedCigs)));if(Number.isInteger(n)&&n>0)edit(k,d=>d.slippedCigs=n);
+      if(k===dk()&&confirm('Reset smoke-free timer to now?'))S.config.quitStartISO=new Date().toISOString()}
+  
+  }else edit(k,d=>{
+    if(f==='carry'){d.weekendExempt=x==='na';d.zeroWorkdayCarry=x==='na'?null:b}
+    if(f==='cut')d.cutTargetHit=b;if(f==='move')d.movementDone=b;if(f==='sleep')d.sleepBeforeCutoff=b;
+  });
+  persist();
+}
+function nextRisk(){
+  const n=new Date(),m=n.getHours()*60+n.getMinutes(),we=isWeekend(dk(n));
+  const list=[[450,'Wake-Up'],[465,'Loo Rule'],...(we?[]:[[525,'Leave tobacco at home']]),[810,'Post-lunch'],[1080,we?'6 PM transition':'Reaching home'],[1200,'Post-dinner']];
+  const hit=list.find(([t])=>t>m);
+  return hit?hhmm(hit[0])+' '+hit[1]:'07:30 Wake-Up (tomorrow)';
+}
+function checkin(){
+  const k=logDate,d=day(k),c=checks(k,d),t=smokeFree(),a=avg7(k);
+  const pf=v=>v===null?'NOT LOGGED':v?'PASS':'FAIL';
+  return['QUIT & CUT CHECK-IN ('+k+')',
+  '- 0 Cigs: '+pf(c.cig)+' (Streak: '+t.d+'d '+t.h+'h)',
+  '- Workday Carry 0: '+(exempt(k,d)?(isWeekend(k)?'WEEKEND':'OFF-DUTY'):pf(d.zeroWorkdayCarry)),
+  '- Steady Cut Target: '+pf(c.cut),'- Movement (Bands/Walk): '+pf(c.move),
+  '- Sleep < '+S.config.sleepCutoffHHMM+': '+pf(c.sleep)+' (Bedtime: '+(d.bedtimeHHMM||'—')+')',
+  '- Fasted Weight: '+(d.fastedWeightKg===null?'—':d.fastedWeightKg+' kg')+' (7D Avg: '+(a===null?'—':a.toFixed(1)+' kg')+' | Waist: '+(d.waistCm===null?'—':d.waistCm+' cm')+')',
+  '- Urges Survived: '+d.urgesSurvived+' | Snack Swaps Blocked: '+d.snackSwapsBlocked+' (~'+d.snackSwapsBlocked*S.config.defaultSwapKcal+' kcal)',
+  '- Next Risk Window: '+nextRisk()].join('\n');
+}
+async function copyText(text,title){
+  try{await navigator.clipboard.writeText(text);modal('<h3>Copied</h3><textarea readonly>'+esc(text)+'</textarea><button class="wide" data-a="close">Done</button>')}
+  catch(e){modal('<h3>'+title+'</h3><p class="mu">Copy blocked. Press and hold, then Select All → Copy.</p><textarea readonly>'+esc(text)+'</textarea><button class="wide" data-a="close">Done</button>');$('#modal textarea').select()}
+}
+const FIELDS=[['startWeightKg','Start weight (kg)'],['goalWeightKg','Goal weight (kg)'],['baselineCigsPerDay','Baseline cigs/day'],['costPerCigInr','Cost per cig (₹)'],['defaultSwapKcal','Snack swap (kcal)']];
+const localDT=iso=>{const d=new Date(iso);return dk(d)+'T'+pad(d.getHours())+':'+pad(d.getMinutes())};
+function setup(){
+  const c=S.config;
+  return'<section class="card"><h2>Config</h2><label for="quitStart">Quit start (current streak)</label><input id="quitStart" type="datetime-local" value="'+localDT(c.quitStartISO)+'"><label for="saveStart">Savings counted from</label><input id="saveStart" type="datetime-local" value="'+localDT(c.savingsStartISO)+'">'+
+  FIELDS.map(([k,l])=>'<label for="'+k+'">'+l+'</label><input id="'+k+'" type="number" inputmode="decimal" step="any" min="0" value="'+c[k]+'">').join('')+
+  '<label for="cut">Sleep cutoff</label><input id="cut" type="time" value="'+c.sleepCutoffHHMM+'"><button class="wide" data-a="saveCfg">Save config</button></section>'+
+  '<section class="card"><h2>Backup &amp; restore</h2><button class="wide" data-a="download">Download .json</button><button class="wide" data-a="copyJSON">Copy JSON to clipboard</button><label for="imp">Paste backup JSON</label><textarea id="imp" style="height:110px"></textarea><label for="file">Or choose a file</label><input id="file" type="file" accept=".json,application/json"><button class="wide" data-a="preview">Preview import</button><button class="wide red" data-a="reset">Reset All Data</button></section>'+
+  '<section class="card"><h2>Google Tasks anchors</h2><p>07:30 Wake-Up<br>07:45 Loo Rule<br>08:45 Zero Carry (Mon–Fri)</p><button class="wide" data-a="tasks">Open Google Tasks</button><p class="mu" style="margin-top:8px">No two-way sync: this app cannot tick tasks, and ticking there does nothing here.</p></section>'+
+  '<section class="card"><h2>iPhone notes</h2><p class="mu">Keep ONE Home Screen icon. Its storage is separate from Safari. Export a backup before deleting it.<br><br>Back Tap / Action Button: a Shortcuts “Open URL” with ?sos=1 normally opens Safari, not the icon. Urges or slips logged there do NOT reach your Home Screen data. Use it for the countdown only, or open the icon and tap SOS.</p></section>';
+}
+function num(id){const v=$('#'+id).value.trim();return v===''?null:Number(v)}
+function saveCfg(){
+  const c={...S.config};
+  for(const[k]of FIELDS){const v=num(k);if(v===null||!Number.isFinite(v)||v<0)return alert('Check: '+k);c[k]=v}
+  for(const[id,k]of[['quitStart','quitStartISO'],['saveStart','savingsStartISO']]){
+    const v=$('#'+id).value;if(!v||new Date(v)>new Date())return alert('Start times cannot be blank or in the future');
+    if(v!==localDT(c[k]))c[k]=new Date(v).toISOString();
+  }
+  c.sleepCutoffHHMM=$('#cut').value||c.sleepCutoffHHMM;
+  S.config=c;persist();alert('Saved');
+}
+let pending=null;
+function preview(){
+  try{pending=StorageAdapter.importJSON($('#imp').value)}catch(e){return alert('Import rejected: '+e.message+'. Nothing changed.')}
+  const ks=Object.keys(pending.days).sort();
+  modal('<h3>Replace all data?</h3><p>'+ks.length+' day(s)'+(ks.length?' · '+ks[0]+' → '+ks[ks.length-1]:'')+'<br>Quit start: '+esc(new Date(pending.config.quitStartISO).toLocaleString())+'<br>Updated: '+esc(pending.updatedAt)+'</p><button class="wide" data-a="doImport">Overwrite</button><button class="wide" data-a="close">Cancel</button>');
+}
+function download(){
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([StorageAdapter.exportJSON(S)],{type:'application/json'}));
+  a.download='quit-and-cut-'+dk()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function modal(html){$('#modal').innerHTML='<div class="overlay dim" role="dialog" aria-modal="true"><div class="card">'+html+'</div></div>'}
+function closeModal(){$('#modal').innerHTML='';pending=null}
+
+const CMDS=['Chug a full glass of water.','Cold water on your face. Now.','20 pushups.','Walk for 5 minutes.'];
+const standalone=()=>navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+function startSOS(){
+  const t=S.activeTimers;
+  if(!t.sosEndsAtMs){t.sosEndsAtMs=Date.now()+6e5;t.sosTrigger=manual||autoSlot();StorageAdapter.save(S)}
+  showSOS();
+}
+function showSOS(){
+  const cmd=CMDS[Math.floor(S.activeTimers.sosEndsAtMs/1000)%CMDS.length];
+  const ios=/iPhone|iPad/.test(navigator.userAgent);
+  $('#sos').innerHTML='<div class="overlay" role="dialog" aria-modal="true"><h2>SOS</h2><div id="sosTime" class="mono">10:00</div><h3>'+cmd+'</h3><p class="mu" style="margin:16px 0 28px">Craving peak fades in 3–5 min. Smoking resets the clock; snacking eats your deficit.</p>'+(ios&&!standalone()?'<p class="amb">Safari copy: this does not log to your Home Screen app.</p>':'')+'<button class="wide" style="background:var(--g);color:#04150f;min-height:60px" data-a="survived">Survived (+1 urge beaten)</button><button class="wide red" data-a="slip">I Slipped</button></div>';
+  tick();
+}
+function endSOS(){Object.assign(S.activeTimers,{sosEndsAtMs:null,sosTrigger:null});$('#sos').innerHTML='';closeModal();persist()}
+function slipModal(){
+  modal('<h3>Log a slip?</h3><p class="mu">Marks today FAIL and resets the smoke-free timer.</p><p style="margin-top:8px">Trigger:</p>'+['Meal','Work break','Alcohol','Loo / morning','Stress','Other'].map(t=>'<button class="wide" data-a="doSlip" data-v="'+t+'">'+t+'</button>').join('')+'<button class="wide" data-a="close">Cancel</button>');
+}
+function doSlip(tag){
+  edit(dk(),d=>{d.slippedCigs++;d.zeroCigs=false;d.slipTriggers.push(tag)});
+  S.config.quitStartISO=new Date().toISOString();endSOS();
+}
+function tick(){
+  const now=Date.now(),t=S.activeTimers;
+  const fmt=ms=>{const s=Math.ceil(ms/1000);return pad(Math.floor(s/60))+':'+pad(s%60)};
+  const st=$('#sosTime');if(st&&t.sosEndsAtMs)st.textContent=fmt(Math.max(0,t.sosEndsAtMs-now));
+  const m=$('#morning');if(m&&t.morningEndsAtMs){const left=t.morningEndsAtMs-now;m.textContent=left>0?fmt(left):left>-36e5?'00:00 DONE':'03:00'}
+  const tm=$('#timer');if(tm)tm.textContent=timerText();
+}
+function render(){
+  if(StorageAdapter.corrupt){
+    $('#nav').innerHTML='';
+    $('#app').innerHTML='<section class="card"><h3 class="red">Saved data is unreadable</h3><p>'+esc(StorageAdapter.corrupt.msg)+'</p><p class="mu">Nothing has been overwritten. Copy the raw data first.</p><textarea readonly>'+esc(StorageAdapter.corrupt.raw)+'</textarea><button class="wide" data-a="copyRaw">Copy raw data</button><button class="wide red" data-a="wipeCorrupt">Start fresh (erases it)</button></section>';
+    return;
+  }
+  $('#app').innerHTML=(StorageAdapter.failed?'<section class="card red">Storage unavailable. Nothing is being saved.</section>':'')+{hud,audit,log,setup}[tab]();
+  $('#nav').innerHTML=[['hud','HUD'],['audit','Audit'],['log','Log'],['setup','Setup']].map(([k,l])=>'<button data-a="tab" data-v="'+k+'" class="'+(tab===k?'on':'')+'">'+l+'</button>').join('');
+  tick();
+}
+const A={
+  tab:v=>{tab=v;if(v==='log')logDate=dk();render();scrollTo(0,0)},
+  slot:v=>{manual=v;render()},auto:()=>{manual=null;render()},
+  swap:()=>{edit(dk(),d=>d.snackSwapsBlocked++);render()},
+  unswap:()=>{edit(dk(),d=>d.snackSwapsBlocked=Math.max(0,d.snackSwapsBlocked-1));render()},
+  check:v=>{edit(dk(),d=>d.morningChecks[v]=!d.morningChecks[v]);render()},
+  morning:()=>{S.activeTimers.morningEndsAtMs=Date.now()+18e4;persist()},
+  tasks:()=>window.open('https://tasks.google.com','_blank','noopener'),
+  sos:startSOS,survived:()=>{edit(dk(),d=>d.urgesSurvived++);endSOS()},slip:slipModal,doSlip,
+  editStart:()=>modal('<h3>Edit start time</h3><label for="es">Smoke-free since</label><input id="es" type="datetime-local" max="'+localDT(new Date().toISOString())+'" value="'+localDT(S.config.quitStartISO)+'"><button class="wide" data-a="saveStart">Save</button><button class="wide" data-a="close">Cancel</button>'),
+  saveStart:()=>{const v=$('#es').value;if(!v||new Date(v)>new Date())return alert('Pick a past time');const iso=new Date(v).toISOString(),c=S.config;
+    const slipped=Object.values(S.days).some(d=>d.slippedCigs);if(!slipped||iso<c.savingsStartISO)c.savingsStartISO=iso;c.quitStartISO=iso;closeModal();persist()},
+  close:closeModal,
+  saveW:()=>{const w=num('w'),wa=num('wa');if((w!==null&&!(w>=30&&w<=250))||(wa!==null&&!(wa>=40&&wa<=200)))return alert('Out of range. Weight 30–250 kg, waist 40–200 cm.');
+    edit(dk(),d=>{d.fastedWeightKg=w===null?null:Math.round(w*20)/20;d.waistCm=wa});render()},
+  set:setField,pick:v=>{logDate=v;render();scrollTo(0,0)},
+  copy:()=>copyText(checkin(),'Check-in'),
+  saveCfg,preview,download,copyJSON:()=>copyText(StorageAdapter.exportJSON(S),'Backup JSON'),
+  doImport:()=>{if(!pending)return;S=pending;closeModal();persist();alert('Imported')},
+  reset:()=>modal('<h3 class="red">Reset all data?</h3><p>Export a backup first.</p><button class="wide" data-a="reset2">Continue</button><button class="wide" data-a="close">Cancel</button>'),
+  reset2:()=>modal('<h3 class="red">Last warning. This cannot be undone.</h3><button class="wide" data-a="close">Keep my data</button><button class="wide red" data-a="doReset">Erase everything</button>'),
+  doReset:()=>{S=defaults();closeModal();$('#sos').innerHTML='';persist()},
+  copyRaw:()=>copyText(StorageAdapter.corrupt.raw,'Raw data'),
+  wipeCorrupt:()=>{if(!confirm('Erase unreadable data?'))return;StorageAdapter.corrupt=null;S=defaults();persist()}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b.dataset.v)});
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id==='date'&&t.value&&t.value<=dk()){logDate=t.value;render()}
+  if(t.id==='bed'){edit(logDate,d=>{d.bedtimeHHMM=t.value;d.sleepBeforeCutoff=t.value?sleepOk(t.value):null});render()}
+  if(t.id==='file'&&t.files[0])t.files[0].text().then(x=>$('#imp').value=x);
+});
+const typing=()=>document.activeElement&&/INPUT|TEXTAREA/.test(document.activeElement.tagName);
+let lastDay=dk();
+function resume(){
+  if(dk()!==lastDay){if(logDate===lastDay)logDate=dk();lastDay=dk();manual=null;if(!typing())render()}
+  else if(tab==='hud'&&autoSlot()!==lastSlot){manual=null;render()}
+  tick();
+}
+['visibilitychange','pageshow','focus'].forEach(n=>(n==='visibilitychange'?document:window).addEventListener(n,resume));
+window.addEventListener('storage',e=>{if(e.key===KEY){S=StorageAdapter.load();render()}});
+setInterval(resume,1000);
+render();
+if(!StorageAdapter.corrupt){
+  const q=new URLSearchParams(location.search);
+  if(q.get('sos')==='1'||q.get('action')==='sos')startSOS();else if(S.activeTimers.sosEndsAtMs)showSOS();
+}
+if(location.protocol==='https:'&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+</script>
+</body>
+</html>
